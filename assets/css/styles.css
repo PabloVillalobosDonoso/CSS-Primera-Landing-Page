@@ -64,6 +64,10 @@ img{
     border-color: black;
 }
 
+.fila-producto li{
+    width: 20%;
+}
+
 .fila-producto img{
     width: 15vh;
     height: auto;
@@ -77,4 +81,8 @@ main{
 footer{
     background-color: blue;
     color: white;
+    display: flex;
+    flex-direction: row;
+    height: 10vh;
+    gap: 6vh;
 }
